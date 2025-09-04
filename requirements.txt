@@ -1,1 +1,1 @@
--e git+https://github.com/AnkiHonnaiah/corelib.git@v1.2.0#egg=corelib
+-e git+https://github.com/AnkiHonnaiah/corelib.git@v2.1.0#egg=corelib
